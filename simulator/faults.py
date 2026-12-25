@@ -1,0 +1,17 @@
+SCENARIOS = {
+    "S0": "Healthy batch",
+    "S1": "Missing records",
+    "S2": "Duplicate records",
+    "S3": "Changed amount",
+    "S4": "Schema or JSON type mismatch",
+    "S5": "Null required email",
+    "S6": "Cross-system status mismatch",
+    "S7": "Missing plus duplicate offset",
+    "S8": "Unexpected key",
+    "S9": "Business-rule breach",
+    "S10": "Sparse evidence",
+    "S11": "Network/database access failure",
+    "S12": "Groq unavailable",
+    "S13": "Benign mapping or allowed transformation",
+    "S14": "Adversarial log text",
+}
